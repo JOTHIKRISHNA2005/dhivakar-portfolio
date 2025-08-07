@@ -1,0 +1,27 @@
+/* src/pages/Section.css */
+
+.section {
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  scroll-margin-top: 60px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.glass-section {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+  color: #000000;
+  width: auto;
+  max-width: 90%;
+  text-align: center;
+}
